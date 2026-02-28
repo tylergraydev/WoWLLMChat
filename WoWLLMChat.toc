@@ -1,0 +1,8 @@
+## Interface: 120001
+## Title: WoW LLM Chat
+## Notes: Chat with an LLM from inside World of Warcraft
+## Author: You
+## Version: 1.0.0
+## SavedVariables: WoWLLMChatDB
+
+LLMChat.lua

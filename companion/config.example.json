@@ -1,0 +1,9 @@
+{
+    "openai_api_key": "YOUR_API_KEY_HERE",
+    "model": "gpt-4o",
+    "wow_log_path": "C:/Program Files (x86)/World of Warcraft/_retail_/Logs/WoWChatLog.txt",
+    "chunk_size": 230,
+    "inter_chunk_delay": 0.15,
+    "inter_command_delay": 0.3,
+    "system_prompt": "You are a helpful World of Warcraft assistant. Keep responses concise."
+}
